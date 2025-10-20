@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "SIR Mapping App by Sukamal",
+    "slug": "sir-mapping-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#000000"
+      },
+      "package": "com.sukamal.sirmapping",
+      "versionCode": 3
+    },
+    "web": {
+      "favicon": "./assets/icon.png",
+      "bundler": "metro",
+      "output": "static",
+      "registerServiceWorker": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1063654b-c10a-44f3-941c-b0f575bb4f3c"
+      }
+    }
+  }
+}
